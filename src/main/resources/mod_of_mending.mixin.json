@@ -41,7 +41,8 @@
         "enderutilities.InputEventHandlerMixin",
         "lockdown.GuiMainMenuTweakedMixin",
         "mcjty.AbstractContainerWidgetMixin",
-        "mcjty.SliderMixin"
+        "mcjty.SliderMixin",
+        "xaerominimap.GuiAddWaypointMixin"
     ],
     "server": [],
     "setSourceFile": true,
