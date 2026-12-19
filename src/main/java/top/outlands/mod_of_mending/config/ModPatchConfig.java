@@ -47,6 +47,8 @@ public class ModPatchConfig {
     public boolean enableSolarFlux = true;
     @Config.Name("Enable XaeroPlus Patch")
     public boolean enableXP = true;
+    @Config.Name("Enable Xaero's Minimap Transformer Patches")
+    public boolean enableXaeroMinimapTransformers = true;
     @Config.Name("Enable TFC Medical Patch")
     public boolean enableTFCMedical = true;
     @Config.Name("Enable Censored ASM Patch")

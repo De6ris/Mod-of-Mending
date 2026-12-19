@@ -77,6 +77,7 @@ import top.outlands.mod_of_mending.compat.transformer.vintagefix.MixinConfigPlug
 import top.outlands.mod_of_mending.compat.transformer.valkyrienskies.WorldPhysicsColliderTransformer;
 import top.outlands.mod_of_mending.compat.transformer.vampirism.TConstructBloodConversionTransformer;
 import top.outlands.mod_of_mending.compat.transformer.vampirism.WorldGenVampireOrchidTransformer;
+import top.outlands.mod_of_mending.compat.transformer.xaerominimap.XaeroMinimapTransformer;
 import top.outlands.mod_of_mending.compat.transformer.zerocore.DisplayListTransformer;
 import top.outlands.foundation.TransformerDelegate;
 import top.outlands.foundation.boot.ActualClassLoader;
@@ -469,6 +470,10 @@ public class TransformerHelper {
         if (ModOfMendingConfig.modPatchConfig.enableVintageFixPatch) {
             TransformerDelegate.registerExplicitTransformer(
                     new MixinConfigPluginTransformer(), "org.embeddedt.vintagefix.core.MixinConfigPlugin");
+        }
+        if (ModOfMendingConfig.modPatchConfig.enableXaeroMinimapTransformers) {
+            TransformerDelegate.registerExplicitTransformer(
+                    new XaeroMinimapTransformer(), "xaero.common.core.transformer.GuiIngameForgeTransformer");
         }
 
         // ======================================== Common patches below ===============================================
